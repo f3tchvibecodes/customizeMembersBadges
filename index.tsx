@@ -146,7 +146,7 @@ function BadgeSettings() {
 }
 
 export default definePlugin({
-    name: "CustomizeMembersBadge",
+    name: "CustomizeMembersBadges",
     description: "Customize visibility of other member's badges.",
     authors: [Devs.f3tch],
     settings,
